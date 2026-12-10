@@ -1,0 +1,20 @@
+{
+  "name": "librt",
+  "package": "librt",
+  "version": "1.0.0",
+  "title": "مكتبة librt للغة APL",
+  "description": "مكتبة librt للغة APL. كلمات عربية للغة APL تلف حزمة librt.",
+  "entry": "librt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "librt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "librt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-librt"
+}
